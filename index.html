@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>todolist</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body
+    class="bg-[#f1f3f5;] font-[sans-serif] h-screen p-5 flex justify-center items-center"
+  >
+    <div class="w-full max-w-[500px] bg-[#fff] shadow-xl">
+      <header
+        class="bg-[#7749f8] text-[white] pt-5 pr-[25px] pb-5 pl-[25px] rounded-tr-xl rounded-tl-xl"
+      >
+        <h1 class="text-[24px] font-semibold">
+          <i class="fas fa-check-circle"></i>
+          My Tasks
+        </h1>
+        <p class="text-[14px] opacity-[0.9]">Saturday, Feb 7</p>
+      </header>
+      <main>
+        <section class="bg-[#f8f9fa] pt-5 pr-[25px] pb-5 pl-[25px]">
+          <input
+            type="text"
+            placeholder="What do you need to do?"
+            id="task-input"
+            class="pt-3 pr-[15px] pb-3 pl-[15px] text-[16px] border-1 border-[#dee2e6] rounded-[6px] bg-[white] w-[400px] focus:border-[#7749f8] focus:outline-none"
+          />
+          <button
+            id="add-task"
+            class="bg-[#7749f8] text-[white] w-[40px] h-[40px] border-none rounded-[6px] cursor-pointer ml-[5px] transition-all duration-[0.2] hover:bg-[#9775fa]"
+          >
+            <i class="fas fa-plus"></i>
+          </button>
+        </section>
+        <section
+          class="flex gap-[15px] pt-[15px] pr-[25px] pb-[15px] border-b border-[#e9ecef]"
+        >
+          <div class="ml-[25px]">
+            <span
+              class="text-[#868e96] pt-[5px] pr-[3px] pb-[5px] pl-[3px] font-medium transition-all duration-[0.2] cursor-pointer hover:text-[#7749f8]"
+              >All</span
+            >
+            <!-- <span
+            class="text-[#868e96] pt-[5px] pr-[3px] pb-[5px] pl-[3px] font-medium transition-all duration-[0.2] cursor-pointer hover:text-[#7749f8]"
+            >Active</span
+          >
+          <span
+            class="text-[#868e96] pt-[5px] pr-[3px] pb-[5px] pl-[3px] font-medium transition-all duration-[0.2] cursor-pointer hover:text-[#7749f8]"
+            >Completed</span
+          > -->
+          </div>
+        </section>
+        <section class="pt-[15px] pr-0 pb-[15px] pl-0 max-h-[300px]">
+          <ul id="task-list"></ul>
+          <!-- <div
+            class="flex flex-col items-center justify-center pt-[40px] pr-0 pb-[40px] pl-0 text-[#868e96]"
+          >
+            <i
+              class="fas fa-clipboard-list text-[40px] mb-[10px] opacity-[0.7]"
+            ></i>
+            <p>No tasks here yet</p>
+          </div> -->
+        </section>
+        <footer
+          class="flex justify-between items-center pt-[15px] pr-[25px] pb-[15px] pl-[25px] bg-[#f8f9fa] text-[14px]"
+        >
+          <p id="item-left" class="text-[#868e96]">0 items left</p>
+          <button
+            id="clear-completed"
+            class="bg-none text-[#868e96] cursor-pointer transition-all duration-[0.2] hover:text-[#fa5252]"
+          >
+            Clear completed
+          </button>
+        </footer>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
